@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="WardWatch helps residents report local problems like potholes, dead streetlights and water cuts, and track them until they are fixed.">
+<title>WardWatch: report and track local problems</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b5563'/%3E%3Cpath d='M16 6a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z' fill='%23fff'/%3E%3Ccircle cx='16' cy='13' r='2.6' fill='%230b5563'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem("ww-theme")||(matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header>
+  <a class="brand" href="#/home" aria-label="WardWatch home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M16 6a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#fff"/><circle cx="16" cy="13" r="2.6" fill="currentColor"/></svg>
+    <span>Ward<em>Watch</em></span>
+  </a>
+  <nav id="nav" aria-label="Main"></nav>
+  <button id="theme" type="button" aria-pressed="false">Dark mode</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer>
+  <div class="inner">
+    <div><b>WardWatch</b><br>Report it. Support it. Track it until it is fixed.</div>
+    <div><a href="#/issues">Browse reports</a> · <a href="#/report">Report a problem</a> · <a href="#/home" data-faq>FAQ</a></div>
+    <div>Demo project. Reports stay in your browser and are not sent to any real authority.</div>
+  </div>
+</footer>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
